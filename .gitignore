@@ -1,0 +1,32 @@
+# ---- Python / backend ----
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+backend/pathfinder.db
+backend/*.db
+# Derived ML artifacts (~20MB). Rebuilt by `python -m app.ml.build_cache`,
+# and regenerated automatically at runtime if absent — never a source of truth.
+backend/.ml_cache/
+.env
+*.env
+
+# ---- Node / frontend ----
+node_modules/
+dist/
+frontend/dist/
+.vite/
+
+# ---- Editors / OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---- Logs ----
+*.log
+npm-debug.log*
+docs/
